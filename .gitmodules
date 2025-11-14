@@ -1,0 +1,8 @@
+[submodule "microservices/comment"]
+	path = microservices/comment
+	url = git@github.com:vjmp06/ems-algacomments-comment.git
+	branch = main
+[submodule "microservices/moderate"]
+	path = microservices/moderate
+	url = git@github.com:vjmp06/ems-algacomments-moderate.git
+	branch = main
